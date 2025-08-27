@@ -1,0 +1,19 @@
+.button {
+  color: var(--color-secondary-light);
+  background-color: var(--color-primary-light);
+  border-radius: 32px;
+  border: transparent;
+  width: 219px;
+  height: 53px;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 100%;
+  font-family: inherit;
+  transition: color 0.2s, background-color 0.2s, border 0.1s;
+}
+
+.button:hover {
+  color: var(--color-primary-dark);
+  background-color: transparent;
+  border: 2px solid var(--color-primary-light);
+}

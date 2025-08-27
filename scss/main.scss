@@ -1,0 +1,22 @@
+@import "./fonts";
+@import "./base";
+
+@import "./utils/utils";
+@import "./utils/variables";
+
+@import "./components/buttons";
+@import "./components/carousel";
+@import "./components/contacts-form";
+@import "./components/modal-form";
+@import "./components/links";
+
+@import "./layouts/container";
+@import "./layouts/modal";
+@import "./layouts/section";
+@import "./layouts/header";
+@import "./layouts/hero-section";
+@import "./layouts/about-section";
+@import "./layouts/why-us-section";
+@import "./layouts/procedures-section";
+@import "./layouts/contacts-section";
+@import "./layouts/footer";

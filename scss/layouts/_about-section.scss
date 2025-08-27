@@ -1,0 +1,95 @@
+.about-container {
+  align-items: center;
+}
+
+.about-title {
+  line-height: 1.5;
+}
+
+.accent {
+  color: var(--color-primary-light);
+}
+
+.face-photo {
+  border-radius: 50%;
+}
+
+.face-photo.margin-left {
+  margin-left: 175px;
+}
+
+.about-text {
+  margin: 0 auto;
+}
+
+.about-text.margin-bottom {
+  margin-bottom: 40px;
+}
+
+.text-accent {
+  font-weight: 600;
+  font-style: "Roboto", SemiBold;
+  text-transform: capitalize;
+}
+
+.about-content {
+  display: flex;
+}
+
+.about-photos {
+  position: relative;
+  display: block;
+  top: -269px;
+  right: -94px;
+}
+
+.large-star,
+.medium-star,
+.small-star {
+  position: absolute;
+  animation-name: star-animation;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes star-animation {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.large-star {
+  fill: var(--color-primary-dark);
+  top: 334px;
+  left: 126px;
+}
+
+.medium-star {
+  fill: var(--color-primary-light);
+  top: 33px;
+  right: 150px;
+}
+
+.small-star {
+  fill: var(--color-secondary-dark);
+  top: 263px;
+  right: 180px;
+}
+
+.about-text {
+  display: block;
+  font-size: 22px;
+  line-height: 38px;
+  max-width: 690px;
+  margin-top: 0;
+}
+
+.accent.capitalize {
+  text-transform: capitalize;
+}

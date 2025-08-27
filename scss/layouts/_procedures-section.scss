@@ -1,0 +1,25 @@
+.procedures-container {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.procedures-list {
+  display: flex;
+  gap: 16px;
+  padding: 0;
+}
+
+.procedures-item {
+  flex-basis: calc((100% - 32px) / 3);
+}
+
+.procedures-photo {
+  border-radius: 4px 120px;
+  background-image: linear-gradient(
+    180deg,
+    rgba(1, 28, 68, 0) 47.4%,
+    rgba(1, 28, 68, 0.73) 82.66%,
+    #011c44 99.06%
+  );
+}

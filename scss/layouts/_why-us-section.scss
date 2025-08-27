@@ -1,0 +1,34 @@
+.why-us-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.why-us-list {
+  display: flex;
+  gap: 56px;
+  flex-wrap: wrap;
+  margin: 0;
+}
+
+.why-us-item {
+  border: 1px solid black;
+  border-radius: 32px;
+  box-shadow: 0 4px 4px 0 rgba(168, 198, 245, 0.38);
+}
+
+.why-us-card {
+  text-align: center;
+  padding: 24px 32px;
+}
+
+.why-us-text {
+  max-width: 252px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 133%;
+}
+
+.why-us-icons {
+  fill: var(--color-primary-light);
+}

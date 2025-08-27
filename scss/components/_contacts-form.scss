@@ -1,0 +1,30 @@
+.contacts-form {
+  background-color: var(--color-primary-dark);
+  border-radius: 32px;
+  padding: 48px 75px 0 75px;
+}
+
+.form-text.contacts {
+  margin-bottom: 0;
+}
+
+.contacts-form-field {
+  margin: 0;
+}
+
+.contacts-form-field:nth-last-child(3) {
+  margin-bottom: 16px;
+}
+
+.contacts-form-button {
+  display: block;
+  margin: 0 auto 8px;
+}
+
+.contacts-form-button:hover {
+  color: var(--color-secondary-light);
+}
+
+.form-terms.contacts {
+  margin-bottom: 48px;
+}

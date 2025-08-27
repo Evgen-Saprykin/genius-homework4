@@ -1,0 +1,26 @@
+.hero-title {
+  text-align: left;
+  color: var(--color-primary-light);
+  text-transform: capitalize;
+  max-width: 529px;
+  line-height: 81%;
+  font-size: 140px;
+  font-weight: 700;
+  font-family: "Play", sans-serif;
+  margin-bottom: 40px;
+}
+
+.hero-section {
+  background-image: url("../images/hero-section.jpg");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
+}
+
+.hero-text {
+  max-width: 230px;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 150%;
+  text-align: center;
+}
